@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nehla Baha – Candidature CFC</title>
+<meta name="claude:search" content="Mini-site de candidature d'une étudiante à la présidence d'un club étudiant. On y découvre son parcours, ses projets en cours, une galerie de photos et de certificats, l'organigramme du club et un formulaire d'avis pour les membres. Design violet, cartes arrondies, disponible en français, arabe et anglais.">
+<meta name="description" content="Houssous Nehla Baha – Candidate à la présidence du CFC (Club Formation des Compétences), ENSM 2026/2027.">
+<meta name="theme-color" content="#24135c">
+<link rel="icon" href="assets/brand/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Outfit:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="nav.home">Accueil</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#accueil">
+      <img id="brandLogo" src="assets/brand/logo-cfc.png" alt="CFC – Club Formation des Compétences" width="56" height="50">
+      <span>Club Formation des Compétences</span>
+    </a>
+    <nav class="links" id="topNav" aria-label="Navigation"></nav>
+    <details class="lang" id="langMenu">
+      <summary aria-label="Langue / اللغة / Language"><span id="langCode">FR</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul>
+        <li><button type="button" data-lang="fr">Français</button></li>
+        <li><button type="button" data-lang="ar" lang="ar">العربية</button></li>
+        <li><button type="button" data-lang="en">English</button></li>
+      </ul>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+  <section class="view" id="v-accueil" data-view="accueil"></section>
+  <section class="view" id="v-candidature" data-view="candidature"></section>
+  <section class="view" id="v-parcours" data-view="parcours"></section>
+  <section class="view" id="v-vision" data-view="vision"></section>
+  <section class="view" id="v-avis" data-view="avis"></section>
+</main>
+
+<footer class="foot" id="foot"></footer>
+
+<nav class="tabs" id="tabNav" aria-label="Navigation"></nav>
+
+<dialog class="lb" id="lb">
+  <figure><img id="lbImg" alt=""></figure>
+  <div class="lb-bar">
+    <button type="button" class="lb-btn" id="lbPrev"></button>
+    <span id="lbCount"></span>
+    <button type="button" class="lb-btn" id="lbNext"></button>
+  </div>
+  <button type="button" class="lb-close" id="lbClose"></button>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/img-dims.js"></script>
+<script src="js/content.js"></script>
+<script src="js/form-config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
